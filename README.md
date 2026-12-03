@@ -19,6 +19,14 @@ Each project lives in its own folder, with its code, a short write-up and instru
 
 More projects coming soon.
 
+## Larger projects
+
+Full research projects with their own repository, tested Python package and continuous integration.
+
+| Project | What it shows | Stack |
+|---------|---------------|-------|
+| [Bank Fragility Audit: 2023 U.S. banking turmoil](https://github.com/mattondidier/bank-fragility-2023) | Did pre-crisis balance-sheet fragilities explain which U.S. banks the stock market punished in March 2023? Event study on 306 listed banks (survivorship-bias-free), cross-sectional regressions with robustness audit, Monte Carlo inference, out-of-sample ranking of SVB, Signature and First Republic | Python, pandas, statsmodels, scikit-learn, pytest, GitHub Actions, FDIC and SEC APIs, yfinance, Tiingo |
+
 ## Getting started
 
 ```bash

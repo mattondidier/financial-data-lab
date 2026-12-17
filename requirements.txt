@@ -6,7 +6,7 @@ python-dotenv
 imageio-ffmpeg
 nelson_siegel_svensson
 ipykernel
-scipy
+scipy>=1.11
 jinja2
 yfinance
 jupyter
